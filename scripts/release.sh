@@ -27,11 +27,14 @@ git pull --ff-only origin "$SOURCE_REF" 2>/dev/null || true
 rm -rf ./build ./xcframework
 mkdir -p ./xcframework
 
+# SWIFT_INSTALL_MODULE_ABI_DESCRIPTOR=NO: the .abi.json files would carry the
+# build machine's absolute source paths; apps do not use them.
 for SDK in iphonesimulator iphoneos; do
   xcodebuild archive -project Feedback.xcodeproj -scheme "$SCHEME" \
     -archivePath "./build/${FRAMEWORK}-${SDK}.xcarchive" \
     -sdk "$SDK" -configuration Release \
-    SKIP_INSTALL=NO BUILD_LIBRARY_FOR_DISTRIBUTION=YES
+    SKIP_INSTALL=NO BUILD_LIBRARY_FOR_DISTRIBUTION=YES \
+    SWIFT_INSTALL_MODULE_ABI_DESCRIPTOR=NO
 done
 
 xcodebuild -create-xcframework \
