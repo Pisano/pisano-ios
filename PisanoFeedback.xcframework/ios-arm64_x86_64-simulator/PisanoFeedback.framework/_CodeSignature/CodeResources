@@ -6,59 +6,59 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		Skmklmp7erZBownP7uDupOg6pkA=
+		0IqjZj5sOLje8SCRy4GFZY5Nk/U=
 		</data>
 		<key>Headers/PisanoFeedback-Swift.h</key>
 		<data>
-		BGye92nFnKXxnDno8w21vLYcQvk=
+		1OBs5CnD6T5jdG5Gb69JDqKOkXo=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		pBqF5HA0y0FWxMoF0W3XQo46yho=
+		NBdUxMm8GHJdvXLKOBMGXKdQ6TU=
 		</data>
 		<key>Modules/PisanoFeedback.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		kwjo8OSp3FKi+APSzXbMu54o3Ck=
+		Lf/vGap5HO04bS/F5eQCg4dik3I=
 		</data>
 		<key>Modules/PisanoFeedback.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		5vWfKqAF8IFIZzXa4n/QQ+zqYy8=
+		WEmei/EXHJM7OMpSGb6VcPq6nvE=
 		</data>
 		<key>Modules/PisanoFeedback.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		RHlX0l+HwASyKg34ivtm3JE+H/o=
+		bkgJbsidLeB5pTBr5tVZmLPU65w=
 		</data>
 		<key>Modules/PisanoFeedback.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		5vWfKqAF8IFIZzXa4n/QQ+zqYy8=
+		WEmei/EXHJM7OMpSGb6VcPq6nvE=
 		</data>
 		<key>Modules/PisanoFeedback.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		sPgOYJjOYJ/yByjd3ba6FS7DwPk=
+		D7efvs95BY9yGdHJS6hiGu6nNrI=
 		</data>
 		<key>Modules/PisanoFeedback.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		kwjo8OSp3FKi+APSzXbMu54o3Ck=
+		Lf/vGap5HO04bS/F5eQCg4dik3I=
 		</data>
 		<key>Modules/PisanoFeedback.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		KNkoFEyizS1t7LO2J7D7pPBfVTg=
+		J3ov0DZof9dkhVV7KjdAeAWEW1c=
 		</data>
 		<key>Modules/PisanoFeedback.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		gdKMySOpIdHyxYz7cb9J2IzMSfc=
+		xoW1vxZrPEmI2H+4+IxndzJxMOU=
 		</data>
 		<key>Modules/PisanoFeedback.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		KNkoFEyizS1t7LO2J7D7pPBfVTg=
+		J3ov0DZof9dkhVV7KjdAeAWEW1c=
 		</data>
 		<key>Modules/PisanoFeedback.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		INADDx9XrEnLvUoX2Eoo/nvXWmQ=
+		d+wGcJWnE9qfLGYhTQjwKscDTWI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		seh4bbNLqMh8S4DQWHjZHOTJ0Pg=
+		EN8rq4OHCerxTAoAHLLpAvluI94=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>WidgetViewController.nib</key>
 		<data>
-		zjJC+7PIbmvwLvW6mztnI9Ztz50=
+		Lp6ujkC6eh3jlJFLAUMuTELKV7c=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -75,91 +75,91 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OTSHUpYMxvRpYw1Ek7p3J34KrEcUiDtsVHmKnH1DfQ0=
+			FIJt3wr71kv36meaM9jF+ZYEIDQdJE3ATPMxyQlYcw0=
 			</data>
 		</dict>
 		<key>Headers/PisanoFeedback-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WeAtD/1zvOv5RjdnfHXVcdzCjX+Gj6bQ7+9GlJK4LsA=
+			tR3zbr9gxo2zzbudk3Uzc62tZyRD/o2LHjmG455fvWo=
 			</data>
 		</dict>
 		<key>Modules/PisanoFeedback.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			A3pa2z28g8P+/nRPGn4AhAPsc0reVJc0HkTbHMD3+Ik=
+			Nr/dYYm/xt0j4jgbE8npbC8gsajm/hYs9yH7B4h3SQw=
 			</data>
 		</dict>
 		<key>Modules/PisanoFeedback.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hAdCulkn67Lc3YCT7QB3VMKk4HxV8zfMx1LVZjfXCJc=
+			djXdP6GnCMhrwNwyRu3etZ5KzqSmtu9J9HcxRIKxSUs=
 			</data>
 		</dict>
 		<key>Modules/PisanoFeedback.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wmH+8dU1jr6uSjJeD1mDlhOGhDZwbOjcw2ogfUd8t7M=
+			0SYBusEwQCeaCaMVAj5s6ncsyS3AboH0yQXWvfQWrBs=
 			</data>
 		</dict>
 		<key>Modules/PisanoFeedback.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hAdCulkn67Lc3YCT7QB3VMKk4HxV8zfMx1LVZjfXCJc=
+			djXdP6GnCMhrwNwyRu3etZ5KzqSmtu9J9HcxRIKxSUs=
 			</data>
 		</dict>
 		<key>Modules/PisanoFeedback.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IcjTCWglKgUHMYuFFOdyelGbrS817C9THiBDD8y3bg0=
+			ffsEbmEMD6Vo1C1gqgvp9tB9ZflxGNfRDcCLlkizS9o=
 			</data>
 		</dict>
 		<key>Modules/PisanoFeedback.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			A3pa2z28g8P+/nRPGn4AhAPsc0reVJc0HkTbHMD3+Ik=
+			Nr/dYYm/xt0j4jgbE8npbC8gsajm/hYs9yH7B4h3SQw=
 			</data>
 		</dict>
 		<key>Modules/PisanoFeedback.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			J3dch98HMB9Ip0FbbPiOGjkgR9ItfIdcYmm2qo+kveo=
+			LQko8vh1mdV+/QqHvsHaxhvHZJWWQaZSWQmEEAxuU+A=
 			</data>
 		</dict>
 		<key>Modules/PisanoFeedback.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WT8q8WuMFkSNNyAwveh91xpgFmhZOL05On+BBiJkDYo=
+			RkR2jz2v98ggMnboYiVTUtCmirmjSXhlMILcvS8C+RE=
 			</data>
 		</dict>
 		<key>Modules/PisanoFeedback.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			J3dch98HMB9Ip0FbbPiOGjkgR9ItfIdcYmm2qo+kveo=
+			LQko8vh1mdV+/QqHvsHaxhvHZJWWQaZSWQmEEAxuU+A=
 			</data>
 		</dict>
 		<key>Modules/PisanoFeedback.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jVrsxXa+e2So94Lnx+FdhbLSnVDZWg/P0M1cW7vkWJM=
+			UJXkavQzwvgTDfdQNCPuzij5n/j5nmls819XRKfL4uA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4/70Fvp5tdhypLNUhVVJRtVBorWLLlFN/Q42MWL5yHI=
+			cqu0uAHo3ktY3R7nPh+0cRqUjLAC/fegtGvG9TrcBnk=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>
@@ -173,7 +173,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vZ5HPgz9ya3CQtFnPdbRxzy1DEoV8ZzokpnIW19XHQU=
+			co3lWLJ1xG9ctD7MDX3OFvHfa0l3hv/ONe7kqAWJraM=
 			</data>
 		</dict>
 	</dict>

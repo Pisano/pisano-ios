@@ -203,17 +203,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Escapable",
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -250,13 +250,6 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -1122,52 +1115,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -1178,10 +1129,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -1305,24 +1298,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           },
           {
             "kind": "Conformance",
@@ -1333,17 +1312,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -1354,13 +1326,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
@@ -1368,17 +1333,38 @@
           },
           {
             "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
           },
           {
             "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -1658,17 +1644,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Escapable",
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -1705,13 +1691,6 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -2149,17 +2128,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Escapable",
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -2196,13 +2175,6 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -2561,24 +2533,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           },
           {
             "kind": "Conformance",
@@ -2589,17 +2547,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -2610,13 +2561,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
@@ -2624,17 +2568,38 @@
           },
           {
             "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
           },
           {
             "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -2711,24 +2676,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           },
           {
             "kind": "Conformance",
@@ -2739,17 +2690,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -2760,13 +2704,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
@@ -2774,17 +2711,38 @@
           },
           {
             "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
           },
           {
             "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -3614,52 +3572,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -3670,10 +3586,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -3805,52 +3763,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -3861,10 +3777,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -4542,17 +4500,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Escapable",
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -4589,13 +4547,6 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -4690,756 +4641,756 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/ViewMode.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/ViewMode.swift",
       "kind": "IntegerLiteral",
       "offset": 169,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/ViewMode.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/ViewMode.swift",
       "kind": "IntegerLiteral",
       "offset": 180,
       "length": 11,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoRequestManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoRequestManager.swift",
       "kind": "Array",
       "offset": 2652,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoManager.swift",
       "kind": "BooleanLiteral",
       "offset": 1027,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/Pisano.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/Pisano.swift",
       "kind": "IntegerLiteral",
       "offset": 193,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/Pisano.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/Pisano.swift",
       "kind": "BooleanLiteral",
       "offset": 884,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/Pisano.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/Pisano.swift",
       "kind": "BooleanLiteral",
       "offset": 5998,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "IntegerLiteral",
       "offset": 398,
       "length": 17,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "IntegerLiteral",
       "offset": 582,
       "length": 17,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "IntegerLiteral",
       "offset": 720,
       "length": 6,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "IntegerLiteral",
       "offset": 937,
       "length": 11,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "IntegerLiteral",
       "offset": 1025,
       "length": 4,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "IntegerLiteral",
       "offset": 1079,
       "length": 7,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "IntegerLiteral",
       "offset": 1155,
       "length": 11,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "IntegerLiteral",
       "offset": 1220,
       "length": 5,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "IntegerLiteral",
       "offset": 1280,
       "length": 10,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "IntegerLiteral",
       "offset": 1350,
       "length": 13,
       "value": "7"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "BooleanLiteral",
       "offset": 2238,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "BooleanLiteral",
       "offset": 2315,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "StringLiteral",
       "offset": 2546,
       "length": 74,
       "value": "\"PisanoEvent(type: \""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "StringLiteral",
       "offset": 2581,
       "length": 1,
       "value": "\", code: \""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "StringLiteral",
       "offset": 2596,
       "length": 1,
       "value": "\", hasChat: \""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "StringLiteral",
       "offset": 2617,
       "length": 1,
       "value": "\", \""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "StringLiteral",
       "offset": 2635,
       "length": 70,
       "value": "\"closeReason: \""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "StringLiteral",
       "offset": 2672,
       "length": 1,
       "value": "\", handledBySDK: \""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "StringLiteral",
       "offset": 2703,
       "length": 1,
       "value": "\")\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Public\/PisanoEvent.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Public\/PisanoEvent.swift",
       "kind": "Dictionary",
       "offset": 4487,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoDataStore.swift",
       "kind": "StringLiteral",
       "offset": 419,
       "length": 26,
       "value": "\"PisanoSDKDetailJSONCache\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoDataStore.swift",
       "kind": "StringLiteral",
       "offset": 488,
       "length": 24,
       "value": "\"PisanoTriggerJSONCache\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoDataStore.swift",
       "kind": "StringLiteral",
       "offset": 552,
       "length": 21,
       "value": "\"PisanoBootJSONCache\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoDataStore.swift",
       "kind": "StringLiteral",
       "offset": 694,
       "length": 22,
       "value": "\"PisanoBootCredential\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoDataStore.swift",
       "kind": "StringLiteral",
       "offset": 752,
       "length": 15,
       "value": "\"display_once_\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoDataStore.swift",
       "kind": "StringLiteral",
       "offset": 814,
       "length": 28,
       "value": "\"display_once_delay_period_\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoDataStore.swift",
       "kind": "StringLiteral",
       "offset": 1148,
       "length": 24,
       "value": "\"display_rate_remainder\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoDataStore.swift",
       "kind": "StringLiteral",
       "offset": 1210,
       "length": 20,
       "value": "\"display_rate_value\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoDataStore.swift",
       "kind": "StringLiteral",
       "offset": 1595,
       "length": 25,
       "value": "\"PisanoSDKLastDetailCode\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoPresentationManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoPresentationManager.swift",
       "kind": "BooleanLiteral",
       "offset": 751,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoPresentationManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoPresentationManager.swift",
       "kind": "Dictionary",
       "offset": 1692,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Managers\/PisanoPresentationManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Managers\/PisanoPresentationManager.swift",
       "kind": "IntegerLiteral",
       "offset": 2374,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/Web.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/Web.swift",
       "kind": "StringLiteral",
       "offset": 146,
       "length": 160,
       "value": "\"window.addEventListener('message', function(e) {\n    window.webkit.messageHandlers.eventHandler.postMessage(e.data);\n});\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/Web.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/Web.swift",
       "kind": "StringLiteral",
       "offset": 345,
       "length": 441,
       "value": "\"(function() {\n    var meta = document.querySelector('meta[name=\"viewport\"]');\n    if (!meta) {\n        meta = document.createElement('meta');\n        meta.setAttribute('name', 'viewport');\n        document.head.appendChild(meta);\n    }\n    meta.setAttribute('content', 'width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no');\n})();\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/Web.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/Web.swift",
       "kind": "StringLiteral",
       "offset": 824,
       "length": 442,
       "value": "\"(function() {\n    var meta = document.querySelector('meta[name=\"viewport\"]');\n    if (!meta) {\n        meta = document.createElement('meta');\n        meta.setAttribute('name', 'viewport');\n        document.head.appendChild(meta);\n    }\n    meta.setAttribute('content', 'width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes');\n})();\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/Web.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/Web.swift",
       "kind": "StringLiteral",
       "offset": 1297,
       "length": 296,
       "value": "\"(function() {\n    var style = document.createElement('style');\n    style.textContent = 'input, textarea, select { font-size: 16px !important; }';\n    if (document.head) {\n        document.head.appendChild(style);\n    }\n})();\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/Web.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/Web.swift",
       "kind": "StringLiteral",
       "offset": 1632,
       "length": 3658,
       "value": "\"(function() {\n    if (window.__pisanoKeyboardViewportSync) return;\n    window.__pisanoKeyboardViewportSync = true;\n\n    function layoutHeightPx() {\n        return Math.round(window.innerHeight || 0);\n    }\n\n    function visibleHeightPx() {\n        if (window.visualViewport && window.visualViewport.height > 0) {\n            return Math.round(window.visualViewport.height);\n        }\n        return layoutHeightPx();\n    }\n\n    function isKeyboardOpen() {\n        var layoutHeight = layoutHeightPx();\n        var visibleHeight = visibleHeightPx();\n        return layoutHeight > 0 && visibleHeight > 0 && visibleHeight < layoutHeight * 0.85;\n    }\n\n    function widgetSelectors() {\n        return [\n            '#psn-widget-content-frame',\n            '.widget-content-container',\n            '#psn-widget-content-frame.mobile-full-page',\n            '.widget-content-container.mobile-full-page'\n        ];\n    }\n\n    function resetWidgetHeights() {\n        widgetSelectors().forEach(function(selector) {\n            document.querySelectorAll(selector).forEach(function(el) {\n                el.style.removeProperty('height');\n                el.style.removeProperty('max-height');\n                el.style.removeProperty('min-height');\n            });\n        });\n    }\n\n    function ensureInternalScroll() {\n        document.querySelectorAll('.widget-content-container, .widget-content').forEach(function(el) {\n            el.style.setProperty('overflow-y', 'auto', 'important');\n            el.style.setProperty('-webkit-overflow-scrolling', 'touch', 'important');\n            el.style.setProperty('touch-action', 'pan-y', 'important');\n        });\n    }\n\n    function applyLayout() {\n        if (!document.getElementById('psn-widget-content-frame')) {\n            return;\n        }\n\n        ensureInternalScroll();\n\n        if (!isKeyboardOpen()) {\n            resetWidgetHeights();\n            return;\n        }\n\n        var heightPx = visibleHeightPx() + 'px';\n        ['#psn-widget-content-frame', '.widget-content-container'].forEach(function(selector) {\n            document.querySelectorAll(selector).forEach(function(el) {\n                el.style.setProperty('height', heightPx, 'important');\n                el.style.setProperty('max-height', heightPx, 'important');\n            });\n        });\n    }\n\n    window.__pisanoApplyViewportLayout = applyLayout;\n\n    if (window.visualViewport) {\n        window.visualViewport.addEventListener('resize', applyLayout);\n        window.visualViewport.addEventListener('scroll', applyLayout);\n    }\n    window.addEventListener('resize', applyLayout);\n    document.addEventListener('focusin', function(event) {\n        var tag = event.target && event.target.tagName;\n        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') {\n            setTimeout(applyLayout, 50);\n            setTimeout(applyLayout, 250);\n        }\n    });\n    document.addEventListener('focusout', function() {\n        setTimeout(applyLayout, 50);\n        setTimeout(applyLayout, 250);\n    });\n})();\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/Web.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/Web.swift",
       "kind": "StringLiteral",
       "offset": 5497,
       "length": 81,
       "value": "\"    document.getElementsByClassName('components')[0].scrollHeight\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/Web.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/Web.swift",
       "kind": "StringLiteral",
       "offset": 5715,
       "length": 17,
       "value": "\"PSN_END_OF_FLOW\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/Web.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/Web.swift",
       "kind": "StringLiteral",
       "offset": 5944,
       "length": 24,
       "value": "\"PSN_FEEDBACK_SUBMITTED\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/Web.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/Web.swift",
       "kind": "StringLiteral",
       "offset": 5996,
       "length": 23,
       "value": "\"PSN_WEB_WIDGET_CLOSED\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/Web.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/Web.swift",
       "kind": "StringLiteral",
       "offset": 6047,
       "length": 23,
       "value": "\"PSN_REDIRECT_TO_STORE\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/KeychainStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/KeychainStore.swift",
       "kind": "StringLiteral",
       "offset": 281,
       "length": 32,
       "value": "\"co.pisano.feedback.credentials\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/Trigger.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/Trigger.swift",
       "kind": "StringLiteral",
       "offset": 379,
       "length": 13,
       "value": "\"customer_id\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/Trigger.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/Trigger.swift",
       "kind": "StringLiteral",
       "offset": 465,
       "length": 13,
       "value": "\"hide_widget\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/Trigger.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/Trigger.swift",
       "kind": "StringLiteral",
       "offset": 510,
       "length": 18,
       "value": "\"hide_widget_type\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/Trigger.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/Trigger.swift",
       "kind": "StringLiteral",
       "offset": 557,
       "length": 14,
       "value": "\"display_rate\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/APIBase.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/APIBase.swift",
       "kind": "StringLiteral",
       "offset": 150,
       "length": 23,
       "value": "\"http:\/\/localhost:3000\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/APIBase.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/APIBase.swift",
       "kind": "StringLiteral",
       "offset": 192,
       "length": 36,
       "value": "\"\/public\/v1\/mobile_sdks\/code\/detail\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/APIBase.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/APIBase.swift",
       "kind": "StringLiteral",
       "offset": 248,
       "length": 37,
       "value": "\"\/public\/v1\/mobile_sdks\/code\/trigger\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Constants\/APIBase.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Constants\/APIBase.swift",
       "kind": "StringLiteral",
       "offset": 306,
       "length": 36,
       "value": "\"http:\/\/127.0.0.1:3001\/web_feedback\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "StringLiteral",
       "offset": 1052,
       "length": 38,
       "value": "\"6B0E5C2A-3F4D-4C1B-9E8A-5D7F2A1C9B34\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "StringLiteral",
       "offset": 1265,
       "length": 29,
       "value": "\"PisanoSurveyWebDataMigrated\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "Array",
       "offset": 1409,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "IntegerLiteral",
       "offset": 1606,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "Array",
       "offset": 1662,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "BooleanLiteral",
       "offset": 1824,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "Array",
       "offset": 1892,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "IntegerLiteral",
       "offset": 2121,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "IntegerLiteral",
       "offset": 2190,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "StringLiteral",
       "offset": 2406,
       "length": 35,
       "value": "\"PisanoPendingWebDataRemovalOrigin\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "StringLiteral",
       "offset": 2555,
       "length": 16,
       "value": "\"PisanoCacher::\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "StringLiteral",
       "offset": 7895,
       "length": 238,
       "value": "\"(function(){var k=[];for(var i=0;i<localStorage.length;i++){var n=localStorage.key(i);if(n.indexOf('\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "StringLiteral",
       "offset": 8031,
       "length": 21,
       "value": "\"')===0){k.push(n);}}k.forEach(function(n){localStorage.removeItem(n);});return true;})()\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "IntegerLiteral",
       "offset": 9881,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "StringLiteral",
       "offset": 11603,
       "length": 16,
       "value": "\"PisanoCacher::\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Helpers\/SurveyWebDataStore.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Helpers\/SurveyWebDataStore.swift",
       "kind": "IntegerLiteral",
       "offset": 11667,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 432,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 463,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 769,
       "length": 9,
       "value": "\"node_id\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 821,
       "length": 6,
       "value": "\"code\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 856,
       "length": 14,
       "value": "\"display_once\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 910,
       "length": 27,
       "value": "\"display_once_delay_period\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 966,
       "length": 14,
       "value": "\"display_rate\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 1017,
       "length": 24,
       "value": "\"close_on_outside_click\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 1070,
       "length": 14,
       "value": "\"disable_zoom\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 1115,
       "length": 16,
       "value": "\"mobile_channel\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 1307,
       "length": 15,
       "value": "\"primary_color\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/SdkDetail.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/SdkDetail.swift",
       "kind": "StringLiteral",
       "offset": 1345,
       "length": 8,
       "value": "\"status\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/CloseStatus.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/CloseStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 791,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/CloseStatus.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/CloseStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 994,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/CloseStatus.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/CloseStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 1154,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/CloseStatus.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/CloseStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 1284,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/CloseStatus.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/CloseStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 1420,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/CloseStatus.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/CloseStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 1538,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/CloseStatus.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/CloseStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 1718,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/Model\/CloseStatus.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/Model\/CloseStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 1813,
       "length": 2,
       "value": "13"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/WidgetViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/WidgetViewController.swift",
       "kind": "Array",
       "offset": 770,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/WidgetViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/WidgetViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 911,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/WidgetViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/WidgetViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1078,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/WidgetViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/WidgetViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1114,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/WidgetViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/WidgetViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1273,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/WidgetViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/WidgetViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1392,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/WidgetViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/WidgetViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1508,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/WidgetViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/WidgetViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1637,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/WidgetViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/WidgetViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 12756,
+      "offset": 13005,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/WidgetViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/WidgetViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 12836,
+      "offset": 13085,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/WidgetMessage.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/WidgetMessage.swift",
       "kind": "StringLiteral",
       "offset": 582,
       "length": 10,
       "value": "\"has_chat\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/pisano\/feedback-ios\/Feedback\/UI\/Widget\/SurveyWebView.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/fios-build\/Feedback\/UI\/Widget\/SurveyWebView.swift",
       "kind": "StringLiteral",
       "offset": 375,
       "length": 14,
       "value": "\"eventHandler\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/Library\/Developer\/Xcode\/DerivedData\/Feedback-bhfvwkyourkatjghqtaexpdybttq\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Feedback\/IntermediateBuildFilesPath\/Feedback.build\/Release-iphonesimulator\/Feedback.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/dd-build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Feedback\/IntermediateBuildFilesPath\/Feedback.build\/Release-iphonesimulator\/Feedback.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 733,
       "length": 12,
       "value": "\"PisanoLogo\""
     },
     {
-      "filePath": "\/Users\/yasirgunes\/Library\/Developer\/Xcode\/DerivedData\/Feedback-bhfvwkyourkatjghqtaexpdybttq\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Feedback\/IntermediateBuildFilesPath\/Feedback.build\/Release-iphonesimulator\/Feedback.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/tmp\/claude-502\/s\/171348418848\/scratchpad\/dd-build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Feedback\/IntermediateBuildFilesPath\/Feedback.build\/Release-iphonesimulator\/Feedback.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 865,
       "length": 7,
