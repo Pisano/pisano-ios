@@ -74,6 +74,8 @@ See [RELEASE_NOTES_2.0.0.md](RELEASE_NOTES_2.0.0.md) for the full list.
 
 ## 📦 Installation
 
+Swift Package Manager is the recommended way to install the SDK. New versions are released there first.
+
 ### Installation with Swift Package Manager
 
 1. In Xcode, go to **File → Add Package Dependencies...**
@@ -82,6 +84,9 @@ See [RELEASE_NOTES_2.0.0.md](RELEASE_NOTES_2.0.0.md) for the full list.
 
 ### Installation with CocoaPods
 
+> [!IMPORTANT]
+> The CocoaPods Trunk became read-only on December 2, 2026 and no longer accepts new versions. `pod 'Pisano', '~> 2.0'` therefore resolves to **2.0.0**, the last version on the Trunk. To get 2.0.1 or later with CocoaPods, point the pod at a tag of this repository as shown below, or move to [Swift Package Manager](#installation-with-swift-package-manager).
+
 1. Create or edit your `Podfile`:
 
 ```ruby
@@ -89,9 +94,11 @@ platform :ios, '15.0'
 use_frameworks!
 
 target 'YourApp' do
-  pod 'Pisano', '~> 2.0'
+  pod 'Pisano', :git => 'https://github.com/Pisano/pisano-ios.git', :tag => '2.0.1'
 end
 ```
+
+   With `:tag`, `pod update` does not move to a newer version by itself: change the tag to update. Releases are listed on the [Releases page](https://github.com/Pisano/pisano-ios/releases).
 
 2. Run the following command in Terminal:
 
