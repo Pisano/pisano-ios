@@ -85,7 +85,7 @@ Swift Package Manager is the recommended way to install the SDK. New versions ar
 ### Installation with CocoaPods
 
 > [!IMPORTANT]
-> The CocoaPods Trunk became read-only on December 2, 2026 and no longer accepts new versions. `pod 'Pisano', '~> 2.0'` therefore resolves to **2.0.0**, the last version on the Trunk. To get 2.0.1 or later with CocoaPods, point the pod at a tag of this repository as shown below, or move to [Swift Package Manager](#installation-with-swift-package-manager).
+> The CocoaPods Trunk became read-only on December 2, 2026 and no longer accepts new versions. `pod 'Pisano', '~> 2.0'` therefore resolves to **2.0.0**, the last version on the Trunk. To get a later version with CocoaPods, point the pod at a tag of this repository as shown below, or move to [Swift Package Manager](#installation-with-swift-package-manager).
 
 1. Create or edit your `Podfile`:
 
@@ -94,7 +94,7 @@ platform :ios, '15.0'
 use_frameworks!
 
 target 'YourApp' do
-  pod 'Pisano', :git => 'https://github.com/Pisano/pisano-ios.git', :tag => '2.0.1'
+  pod 'Pisano', :git => 'https://github.com/Pisano/pisano-ios.git', :tag => '2.0.2'
 end
 ```
 
@@ -325,7 +325,7 @@ Checks the SDK status. It is recommended to use this before displaying the feedb
 - `pisanoCustomer: PisanoCustomer?` - User information (optional)
 - `payload: [String: String]?` - Extra data (optional)
 - `code: String?` - Override code for this call (optional). If not provided, SDK uses the code passed in `Pisano.boot(...)`.
-- `completion: (Bool) -> Void` - Health check result (true: successful, false: failed)
+- `completion: (Bool) -> Void` - Health check result (true: a survey can be shown, false: it cannot, or the check failed). It is `false` when the survey was already shown (display once), is passive, its quota is exceeded or the customer already submitted feedback in the given time period. `display_rate` is not checked: after a `true`, `show` can still end with `.displayRateLimited`.
 
 **Example:**
 
@@ -335,7 +335,7 @@ Pisano.healthCheck(pisanoCustomer: PisanoCustomer(externalId: "USER-789"),
     if isHealthy {
         Pisano.show()
     } else {
-        print("SDK health check failed")
+        print("No survey to show, or the check failed")
     }
 }
 ```
