@@ -380,6 +380,10 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class) BOOL automaticStoreReview;)
 /// with <code>false</code>.
 + (PisanoTask * _Nonnull)bootWithAppId:(NSString * _Nonnull)appId accessKey:(NSString * _Nonnull)accessKey code:(NSString * _Nonnull)code apiUrl:(NSString * _Nonnull)apiUrl feedbackUrl:(NSString * _Nonnull)feedbackUrl eventUrl:(NSString * _Nullable)eventUrl completion:(void (^ _Nullable)(BOOL))completion;
 /// Pisano Health Check
+/// Reports whether a survey can be shown, without showing it: <code>false</code> when
+/// it was already shown (display once), is passive or the server hides it,
+/// or when the check fails. The display rate is not checked, so a <code>show</code>
+/// after a <code>true</code> can still end with <code>.displayRateLimited</code>.
 /// Threading: call from the main thread (recommended). The network
 /// round-trip never blocks the caller. The <code>completion</code> handler is invoked
 /// asynchronously on the main thread.
